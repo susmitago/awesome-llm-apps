@@ -73,6 +73,8 @@ streamlit run travel_agent.py
 
 ## 📂 Browse all templates
 
+To add a template, check the [contribution guide](CONTRIBUTING.md) and [pull request checklist](.github/PULL_REQUEST_TEMPLATE.md). If an example exposes a key, use the [security reporting process](SECURITY.md) and leave the key out of public reports.
+
 ### 🧩 Agent Skills
 
 *Give your coding agent new abilities. One command to install, plain English to use. Every skill ships real code and passes a security + eval CI gate. Works with Claude Code, Codex, Cursor, and other coding agents. [Browse all skills →](agent_skills/)*
